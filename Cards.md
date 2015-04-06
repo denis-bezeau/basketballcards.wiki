@@ -1,5 +1,3 @@
-# Game Cards
-
 Use this page and it's children to go over the design and technical implementation of the game cards.
 
 ## Design
