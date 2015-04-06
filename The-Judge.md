@@ -1,0 +1,1 @@
+I didn't want to call it the referee and give Christian chills, but this is the moderator for game. State validation as James called it in his doc.
