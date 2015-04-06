@@ -1,0 +1,1 @@
+We need an idea of how we want control to work in our first iterations and beyond. It would be nice to have a board class that ensures the correctness of card placement.
